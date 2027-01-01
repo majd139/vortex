@@ -1,0 +1,12 @@
+{
+  "event_id": "EVT-001",
+  "station_id": "Vortex-01",
+  "session_id": "SESSION-01",
+  "scenario_id": "SC-LIFT-01",
+  "ts": "2027-01-01T19:00:00Z",
+  "source": "ESP32",
+  "event_type": "LIFT",
+  "armed": true,
+  "weight_ref_g": 1800,
+  "weight_now_g": 50
+}
